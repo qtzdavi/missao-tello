@@ -1,0 +1,19 @@
+﻿horario;acao;parametro;resultado;detalhe
+04/12/2026 20:26:30.515;Validar percurso;100 x 60 cm;OK;Os dois lados estão dentro do limite
+04/12/2026 20:26:30.515;Iniciar missão;Retângulo 100 x 60 cm;INFO;Drone: Simulador (bateria inicial 80%)
+04/12/2026 20:26:30.515;Conectar;command;OK;Modo SDK ativado
+04/12/2026 20:26:30.515;Consultar bateria;battery?;OK;80%
+04/12/2026 20:26:30.515;Verificar bateria;mínimo 30%;OK;80% >= 30%: missão pode começar
+04/12/2026 20:26:30.515;Decolar;-;OK;
+04/12/2026 20:26:30.515;Avançar;100 cm;OK;
+04/12/2026 20:26:30.515;Girar à direita;90°;OK;
+04/12/2026 20:26:30.515;Avançar;60 cm;NÃO CONFIRMADA;"Sem resposta para ""forward 60"" (falha simulada: comando perdido). O drone pode ter perdido o comando ou ter executado o movimento sem confirmar; o comando NÃO foi repetido."
+04/12/2026 20:26:30.515;Pouso de segurança;land;NÃO CONFIRMADA;"Pouso NÃO confirmado: Sem resposta para ""land"" (falha simulada: comando perdido). O Tello pousa sozinho após 15 s sem comandos."
+04/12/2026 20:26:30.515;Girar à direita;90°;CANCELADA;Não enviada: percurso interrompido
+04/12/2026 20:26:30.515;Avançar;100 cm;CANCELADA;Não enviada: percurso interrompido
+04/12/2026 20:26:30.515;Girar à direita;90°;CANCELADA;Não enviada: percurso interrompido
+04/12/2026 20:26:30.515;Avançar;60 cm;CANCELADA;Não enviada: percurso interrompido
+04/12/2026 20:26:30.515;Girar à direita;90°;CANCELADA;Não enviada: percurso interrompido
+04/12/2026 20:26:30.515;Pousar;-;CANCELADA;Não enviada: percurso interrompido
+04/12/2026 20:26:30.515;Estado final;-;INFO;Simulador: posição (100, 0) cm, orientação 90°, EM VOO, 100 cm percorridos, bateria 77%
+04/12/2026 20:26:30.515;Encerrar missão;-;ERRO;"Missão INTERROMPIDA: falha em ""Avançar 60 cm"" (etapa 4 de 10)"

@@ -1,0 +1,19 @@
+﻿horario;acao;parametro;resultado;detalhe
+04/12/2026 20:26:30.501;Validar percurso;100 x 60 cm;OK;Os dois lados estão dentro do limite
+04/12/2026 20:26:30.501;Iniciar missão;Retângulo 100 x 60 cm;INFO;Drone: Simulador (bateria inicial 80%)
+04/12/2026 20:26:30.501;Conectar;command;OK;Modo SDK ativado
+04/12/2026 20:26:30.501;Consultar bateria;battery?;OK;80%
+04/12/2026 20:26:30.501;Verificar bateria;mínimo 30%;OK;80% >= 30%: missão pode começar
+04/12/2026 20:26:30.501;Decolar;-;OK;
+04/12/2026 20:26:30.501;Avançar;100 cm;OK;
+04/12/2026 20:26:30.501;Girar à direita;90°;OK;
+04/12/2026 20:26:30.502;Avançar;60 cm;NÃO CONFIRMADA;"Sem resposta para ""forward 60"" (falha simulada: comando perdido). O drone pode ter perdido o comando ou ter executado o movimento sem confirmar; o comando NÃO foi repetido."
+04/12/2026 20:26:30.502;Pouso de segurança;land;OK;Pouso confirmado pelo drone
+04/12/2026 20:26:30.502;Girar à direita;90°;CANCELADA;Não enviada: percurso interrompido
+04/12/2026 20:26:30.502;Avançar;100 cm;CANCELADA;Não enviada: percurso interrompido
+04/12/2026 20:26:30.502;Girar à direita;90°;CANCELADA;Não enviada: percurso interrompido
+04/12/2026 20:26:30.502;Avançar;60 cm;CANCELADA;Não enviada: percurso interrompido
+04/12/2026 20:26:30.502;Girar à direita;90°;CANCELADA;Não enviada: percurso interrompido
+04/12/2026 20:26:30.502;Pousar;-;CANCELADA;Não enviada: percurso interrompido
+04/12/2026 20:26:30.508;Estado final;-;INFO;Simulador: posição (100, 0) cm, orientação 90°, no solo, 100 cm percorridos, bateria 76%
+04/12/2026 20:26:30.508;Encerrar missão;-;ERRO;"Missão INTERROMPIDA: falha em ""Avançar 60 cm"" (etapa 4 de 10)"

@@ -1,0 +1,18 @@
+﻿horario;acao;parametro;resultado;detalhe
+04/12/2026 20:26:30.498;Validar percurso;100 x 60 cm;OK;Os dois lados estão dentro do limite
+04/12/2026 20:26:30.498;Iniciar missão;Retângulo 100 x 60 cm;INFO;Drone: Simulador (bateria inicial 30%)
+04/12/2026 20:26:30.498;Conectar;command;OK;Modo SDK ativado
+04/12/2026 20:26:30.498;Consultar bateria;battery?;OK;30%
+04/12/2026 20:26:30.498;Verificar bateria;mínimo 30%;OK;30% >= 30%: missão pode começar
+04/12/2026 20:26:30.498;Decolar;-;OK;
+04/12/2026 20:26:30.498;Avançar;100 cm;OK;
+04/12/2026 20:26:30.498;Girar à direita;90°;OK;
+04/12/2026 20:26:30.498;Avançar;60 cm;OK;
+04/12/2026 20:26:30.498;Girar à direita;90°;OK;
+04/12/2026 20:26:30.498;Avançar;100 cm;OK;
+04/12/2026 20:26:30.498;Girar à direita;90°;OK;
+04/12/2026 20:26:30.498;Avançar;60 cm;OK;
+04/12/2026 20:26:30.498;Girar à direita;90°;OK;
+04/12/2026 20:26:30.498;Pousar;-;OK;
+04/12/2026 20:26:30.499;Estado final;-;INFO;Simulador: posição (0, 0) cm, orientação 0°, no solo, 320 cm percorridos, bateria 20%
+04/12/2026 20:26:30.499;Encerrar missão;-;OK;Missão CONCLUÍDA: todas as ações confirmadas (320 cm planejados)

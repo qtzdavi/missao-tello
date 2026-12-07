@@ -1,0 +1,8 @@
+﻿horario;acao;parametro;resultado;detalhe
+04/12/2026 20:26:30.495;Validar percurso;100 x 60 cm;OK;Os dois lados estão dentro do limite
+04/12/2026 20:26:30.495;Iniciar missão;Retângulo 100 x 60 cm;INFO;Drone: Simulador (bateria inicial 29%)
+04/12/2026 20:26:30.495;Conectar;command;OK;Modo SDK ativado
+04/12/2026 20:26:30.495;Consultar bateria;battery?;OK;29%
+04/12/2026 20:26:30.495;Verificar bateria;mínimo 30%;RECUSADA;Bateria em 29%, abaixo do mínimo de 30%. Decolagem não autorizada.
+04/12/2026 20:26:30.495;Estado final;-;INFO;Simulador: posição (0, 0) cm, orientação 0°, no solo, 0 cm percorridos, bateria 29%
+04/12/2026 20:26:30.495;Encerrar missão;-;RECUSADA;Missão RECUSADA: Bateria em 29%, abaixo do mínimo de 30%. Decolagem não autorizada.
