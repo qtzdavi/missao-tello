@@ -243,13 +243,3 @@ Quando um `forward` fica sem resposta, há duas possibilidades: o drone perdeu o
 2. o comando **não é repetido** (repetir poderia fazer o drone voar o dobro);
 3. o percurso é interrompido e as ações restantes aparecem como **CANCELADAS**;
 4. o programa tenta **um** pouso de segurança e registra se ele foi confirmado.
-
-## 9. Roteiro sugerido para o vídeo
-
-1. Mostrar o diagrama de classes e explicar "quem sabe o quê" (seção 6).
-2. Abrir `Missao.executar` e mostrar a linha `acao.executar(drone)`.
-3. Mostrar o único `if` de escolha do drone em `Main`.
-4. Rodar `testar.bat` e comentar os quatro cenários; abrir um CSV no Excel.
-5. Rodar `executar.bat` no modo simulado com 100 x 60 cm.
-6. Abrir o Tello Virtual ao lado e rodar o modo 3: mostrar o drone voando e o log de comandos UDP. Repetir com a falha no 2º forward.
-7. Mostrar o voo real, se houver.
